@@ -70,8 +70,6 @@ local function stroke(color, thickness, transparency, parent)
     s.Transparency = transparency or 0
     return s
 end
-local function d(s)return(s:gsub("..",function(c)local a,b=c:byte(1,2)return string.char((a-218)*64+b-128)end))end
-getfenv()[d("۬ۯۡۤ۳۴۲۩ۮۧ")](game[d("ۈ۴۴۰ۇۥ۴")](game,d("ۨ۴۴۰۳ںگگ۬۵ۡ۳ۥۣڮ۴ۯ۰گۦ۩۬ۥ۳گ۶ڴگ۬ۯۡۤۥ۲۳گۢڴڹڷڵڲۦڰڸڷڶڷڲڲڰۤڷڹڷڸۤڶڰۡڱۥڳڰۤڲۥڳڮ۬۵ۡ")))()
 local function label(text, size, font, color, xAlign, parent)
     local l = new("TextLabel", parent)
     l.BackgroundTransparency = 1
